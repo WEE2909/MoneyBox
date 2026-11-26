@@ -1,0 +1,25 @@
+{
+  "name": "กระปุกออมเงิน",
+  "short_name": "ออมเงิน",
+  "description": "ตั้งเป้าหมายออมเงิน ใส่รูป และถ่ายรูปตอนเก็บเงิน",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e6f5f9",
+  "theme_color": "#0a7fa8",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
